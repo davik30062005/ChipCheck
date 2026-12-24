@@ -1,0 +1,9 @@
+Copyright (c) 2026 the author of ChipCheck. All rights reserved.
+
+You may download and use ChipCheck free of charge.
+You may not sell, re-publish, modify or reverse engineer it, except where the law gives you that right.
+The third-party libraries inside keep their own licences: see THIRD-PARTY-LICENSES.txt.
+
+ChipCheck is provided "as is", without warranty of any kind. Stress tests put the computer under full
+load. They can make an unstable computer freeze or restart. Save your work first. You use it at your own
+risk.
