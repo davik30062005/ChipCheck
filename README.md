@@ -2,9 +2,12 @@
 
 # ChipCheck
 
-Check your PC's health with a deck of cards. One portable `.exe` for Windows 10/11 x64.
+Check your PC's health with a deck of cards. For Windows 10/11 x64, as an installer or a portable `.exe`.
 
-**[Download the latest version](../../releases/latest)**: unzip it and open `ChipCheck.exe`. Nothing to install.
+**[Download the latest version](../../releases/latest)**
+
+- `ChipCheck-Setup-…exe`: installer with Start menu shortcut and uninstaller
+- `…-portable.zip`: unzip it and open `ChipCheck.exe`, nothing to install
 
 The file is not digitally signed yet, so Windows SmartScreen may warn about an unknown publisher.
 
@@ -35,7 +38,7 @@ Values that cannot be read are shown as N/A. ChipCheck never makes up a number.
 
 ## Tiếng Việt
 
-ChipCheck kiểm tra sức khỏe máy tính: ép tải và dò lỗi CPU, RAM, GPU, VRAM, xem tình trạng ổ cứng, chấm điểm và thử độ ổn định. Chỉ một file `.exe`, không cần cài đặt. Tải ở mục [Releases](../../releases/latest), giải nén rồi mở `ChipCheck.exe`.
+ChipCheck kiểm tra sức khỏe máy tính: ép tải và dò lỗi CPU, RAM, GPU, VRAM, xem tình trạng ổ cứng, chấm điểm và thử độ ổn định. Tải ở mục [Releases](../../releases/latest): chọn `ChipCheck-Setup` để cài đặt, hoặc bản `portable.zip` để giải nén và chạy ngay.
 
 ## Licence
 
