@@ -4,7 +4,9 @@
 
 Check your PC's health with a deck of cards. One portable `.exe` for Windows 10/11 x64.
 
-**Status: in development. The first download will appear under [Releases](../../releases).**
+**[Download the latest version](../../releases/latest)**: unzip it and open `ChipCheck.exe`. Nothing to install.
+
+The file is not digitally signed yet, so Windows SmartScreen may warn about an unknown publisher.
 
 ![Dashboard](images/dashboard.png)
 
@@ -27,11 +29,13 @@ Values that cannot be read are shown as N/A. ChipCheck never makes up a number.
 - Stress tests make the PC hot and loud. Save your work first.
 - The app asks for Administrator rights to read the health of SATA drives.
 - CPU temperature is not shown yet.
+- Tested so far on one PC only: Windows 10, AMD Ryzen and AMD Radeon. NVIDIA, Intel and Windows 11 are untested.
+- Exported reports contain the PC name and drive serial numbers. Check them before you share one.
 - The CPU score is an estimate on the Cinebench R23 scale, not an official Cinebench result. ChipCheck is not connected with Maxon.
 
 ## Tiếng Việt
 
-ChipCheck kiểm tra sức khỏe máy tính: ép tải và dò lỗi CPU, RAM, GPU, VRAM, xem tình trạng ổ cứng, chấm điểm và thử độ ổn định. Chỉ một file `.exe`, không cần cài đặt.
+ChipCheck kiểm tra sức khỏe máy tính: ép tải và dò lỗi CPU, RAM, GPU, VRAM, xem tình trạng ổ cứng, chấm điểm và thử độ ổn định. Chỉ một file `.exe`, không cần cài đặt. Tải ở mục [Releases](../../releases/latest), giải nén rồi mở `ChipCheck.exe`.
 
 ## Licence
 
